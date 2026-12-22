@@ -1,0 +1,9 @@
+# Downloads and user documents only. Installers go in Releases, never in the repository.
+*
+!.gitignore
+!README.md
+!THIRD-PARTY-NOTICES.txt
+!docs/
+!docs/*.pdf
+!images/
+!images/*.png
