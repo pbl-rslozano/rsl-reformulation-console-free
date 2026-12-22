@@ -4,7 +4,7 @@
 
 Test recipe changes on screen before you pay for production trials. The console estimates a product's Nutri-Mark grade from its recipe, shows what costs it the most points, and suggests changes towards the grade you want. It is made for small and medium enterprises and start-ups.
 
-**[Download the latest release](../../releases/latest)** · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.1.3-User-Guide-and-FAQ.pdf)**
+**[Download the latest release](../../releases/latest)** · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.1.4-User-Guide-and-FAQ.pdf)**
 
 ## Please read first
 
