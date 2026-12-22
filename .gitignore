@@ -1,4 +1,4 @@
-# Downloads and user documents only. Installers go in Releases, never in the repository.
+# Downloads and user documents only. Never source code, tests or build scripts.
 *
 !.gitignore
 !README.md
@@ -7,3 +7,7 @@
 !docs/*.pdf
 !images/
 !images/*.png
+!downloads/
+!downloads/*.exe
+!downloads/*.msi
+!downloads/SHA256SUMS.txt

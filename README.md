@@ -4,7 +4,7 @@
 
 Test recipe changes on screen before you pay for production trials. The console estimates a product's Nutri-Mark grade from its recipe, shows what costs it the most points, and suggests changes towards the grade you want. It is made for small and medium enterprises and start-ups.
 
-**[Download the latest release](../../releases/latest)** · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.1.4-User-Guide-and-FAQ.pdf)**
+**[Download for Windows](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64-setup.exe?raw=true)** (2.1.4, build 20261222.3) · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.1.4-User-Guide-and-FAQ.pdf)**
 
 ## Please read first
 
@@ -16,10 +16,16 @@ Test recipe changes on screen before you pay for production trials. The console 
 
 | File | Use it for |
 |---|---|
-| `…-win-x64-setup.exe` | Your own Windows PC. No administrator rights needed. |
-| `…-win-x64.msi` | Windows installation by an IT department. |
+| [Setup file (.exe)](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64-setup.exe?raw=true) | Your own Windows PC. No administrator rights needed. |
+| [Installer package (.msi)](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64.msi?raw=true) | Windows installation by an IT department. |
 
-The installers are not code-signed yet, so Windows may show "Windows protected your PC". Only continue if you downloaded the file from this page: choose **More info**, then **Run anyway**. Each release includes `SHA256SUMS.txt`, so you can check that your download is unchanged.
+The installers are not code-signed yet, so Windows may show "Windows protected your PC". Only continue if you downloaded the file from this page: choose **More info**, then **Run anyway**. Use [SHA256SUMS.txt](downloads/SHA256SUMS.txt) to check that your download is unchanged.
+
+## New in 2.1.4
+
+- The user guide and FAQ open from the **Help** button.
+- The message after "Suggest path" now matches the score on the gauge.
+- Clearer wording on the note about guideline ADG-044-2024.
 
 ## Your data
 
