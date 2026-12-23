@@ -4,7 +4,7 @@
 
 Test recipe changes on screen before you pay for production trials. The console estimates a product's Nutri-Mark grade from its recipe, shows what costs it the most points, and suggests changes towards the grade you want. It is made for small and medium enterprises and start-ups.
 
-**[Download for Windows](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64-setup.exe?raw=true)** (2.1.4, build 20261222.3) · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.1.4-User-Guide-and-FAQ.pdf)**
+**[Download for Windows](downloads/rsL-Reformulation-Console-2.3.0-build20261223.3-win-x64-setup.exe?raw=true)** (2.3.0, build 20261223.3) · **[Read the user guide and FAQ (PDF)](docs/rsL-Reformulation-Console-2.3.0-User-Guide-and-FAQ.pdf)**
 
 ## Please read first
 
@@ -16,16 +16,19 @@ Test recipe changes on screen before you pay for production trials. The console 
 
 | File | Use it for |
 |---|---|
-| [Setup file (.exe)](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64-setup.exe?raw=true) | Your own Windows PC. No administrator rights needed. |
-| [Installer package (.msi)](downloads/rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64.msi?raw=true) | Windows installation by an IT department. |
+| [Setup file (.exe)](downloads/rsL-Reformulation-Console-2.3.0-build20261223.3-win-x64-setup.exe?raw=true) | Your own Windows PC. No administrator rights needed. |
+| [Installer package (.msi)](downloads/rsL-Reformulation-Console-2.3.0-build20261223.3-win-x64.msi?raw=true) | Windows installation by an IT department. |
 
 The installers are not code-signed yet, so Windows may show "Windows protected your PC". Only continue if you downloaded the file from this page: choose **More info**, then **Run anyway**. Use [SHA256SUMS.txt](downloads/SHA256SUMS.txt) to check that your download is unchanged.
 
-## New in 2.1.4
+## New in 2.3.0
 
-- The user guide and FAQ open from the **Help** button.
-- The message after "Suggest path" now matches the score on the gauge.
-- Clearer wording on the note about guideline ADG-044-2024.
+- **Realistic changes for bakery recipes.** Each change now has levels and a limit for the product type. The limits are starting points from research abstracts and judgement, not a standard, so your own trials decide.
+- **Up to three paths to the target grade:** the cheapest, the one with the fewest changes and the one with the safest margin, each with an estimated chance of reaching the grade.
+- **Corrected since 2.1.4:** pure oils and fats are now graded, a recipe that is not physically possible gets no grade, drinks use one named basis, and the search no longer misses paths that reach the target.
+- **Finished projects:** export a report or press **Mark as finished** to mark a project as finished. This matters after the free period, as explained below.
+
+If you have 2.1.4, please update. Recipes saved in 2.1.4 open in 2.3.0 with the earlier change cards. Some results can differ from 2.1.4 because of the corrections.
 
 ## Your data
 
@@ -33,7 +36,16 @@ The console works offline. Recipes stay on your device. Uninstalling the app or 
 
 ## Free use and licence
 
-Free to use until 31 March 2027. After that, continued use needs a licence. Without one, nothing is locked and your earlier work stays accessible, but screens and new reports carry a "free usage due" watermark.
+Everything works free until the end of 31 March 2027, Riyadh time. From 1 April 2027, without a licence:
+
+| Your project | What still works |
+|---|---|
+| Finished | Opens, calculates, tests changes and exports. You can update prices. Changing its ingredients or quantities needs a licence. |
+| Made with a version before 2.3.0 | The same as a finished project. |
+| Unfinished | Can be read and saved as a JSON file. Changes, paths, reports and CSV need a licence. |
+| New | Needs a licence. |
+
+Nothing is deleted. Screens and new reports carry a "free usage due" watermark until a licence is entered.
 
 This is proprietary software by rsLozano. The source code is not published here. Open-source components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 

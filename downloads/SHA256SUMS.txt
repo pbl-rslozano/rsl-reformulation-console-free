@@ -1,2 +1,2 @@
-9e92a663c9bee9edb826af5a47d6dc8183fd689452fbd9de73998b96543c4dae *rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64-setup.exe
-ec484e9ab2da99d04889c6a292ea270d234acc4d826a7bd7efd5bbfb2748d402 *rsL-Reformulation-Console-2.1.4-build20261222.3-win-x64.msi
+a86d9f5cde837590519a0aeecf46cdbf0a0c8f966d9d3bc3974d180d29164e91 *rsL-Reformulation-Console-2.3.0-build20261223.3-win-x64-setup.exe
+9e2290b249a9fb1071f6695ce4032bbd513bd2d2a7996c4a05e5486b3a937289 *rsL-Reformulation-Console-2.3.0-build20261223.3-win-x64.msi

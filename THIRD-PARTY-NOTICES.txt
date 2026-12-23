@@ -7,7 +7,7 @@ affiliated with, endorsed or certified by Sante publique France, QCC or any regu
 
 1. Included in every build (browser, desktop, mobile, PWA)
 ----------------------------------------------------------
-JSZip 3.10.1 (https://stuk.github.io/jszip/): dual licensed MIT or GPLv3; used under the MIT licence.
+JSZip 3.10.2 (https://stuk.github.io/jszip/): dual licensed MIT or GPLv3; used under the MIT licence.
 Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, Antonio Afonso
 pako (bundled inside JSZip, https://github.com/nodeca/pako): MIT licence.
 Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
