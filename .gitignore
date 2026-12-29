@@ -11,3 +11,4 @@
 !downloads/*.exe
 !downloads/*.msi
 !downloads/SHA256SUMS.txt
+!builds.json
